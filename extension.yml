@@ -1,0 +1,7 @@
+name: Linux Terminal
+package: linux-terminal-deckboard
+version: 1.0.0
+description: Execute Linux terminal commands directly from Deckboard
+author: Your Name
+license: MIT
+repository: ""

@@ -1,0 +1,25 @@
+{
+  "name": "linux-terminal-deckboard",
+  "version": "1.0.0",
+  "description": "Execute Linux terminal commands directly from Deckboard",
+  "main": "index.js",
+  "scripts": {
+    "build": "deckboard-kit --build",
+    "install": "deckboard-kit --install"
+  },
+  "keywords": [
+    "deckboard",
+    "linux",
+    "terminal",
+    "cli",
+    "shell"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "deckboard-kit": "^0.3.0"
+  },
+  "devDependencies": {
+    "deckboard-kit-cli": "^1.0.0"
+  }
+}
