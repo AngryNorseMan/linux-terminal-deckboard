@@ -20,7 +20,7 @@ Execute Linux terminal commands directly from your Deckboard interface. This ext
 ### Option 1: Using deckboard-kit (Recommended)
 
 ```bash
-cd /home/leisure/deckboard/extensions/linux-terminal-deckboard
+cd linux-terminal-deckboard
 npm install
 npm run build
 npm run install
@@ -29,7 +29,7 @@ npm run install
 ### Option 2: Manual Build
 
 ```bash
-cd /home/leisure/deckboard/extensions/linux-terminal-deckboard
+cd linux-terminal-deckboard
 npm install
 npm run build
 ```
